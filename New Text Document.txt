@@ -1,1 +1,5 @@
 n bjhbijhbiuj biuj ji oij njnuion ujnunjmjok
+
+ git config --global user.email "20232007010@nwu.ac.bd"
+
+jnjinjinjinm
